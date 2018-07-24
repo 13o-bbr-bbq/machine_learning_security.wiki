@@ -2,7 +2,7 @@
 ---
 
  1. [Kali](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Kali)
- 2. Windows
+ 2. [Windows](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Win)
 
 ## <a name="Kali">Kali</a>
 
@@ -137,3 +137,8 @@ Then, you have to be match argument's values with the values of `config.ini`.
  msgrpc_user : test
  msgrpc_pass : test1234
  ```
+
+---
+## <a name="Win">Windows</a>
+
+Coming soon.
