@@ -1,6 +1,4 @@
 # Installation
----
-
  1. [Kali](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Kali)
  2. [Windows](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Win)
 
