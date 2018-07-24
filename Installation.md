@@ -1,10 +1,10 @@
 # Installation
 ---
 
- 1. Kali Linux
+ 1. [Kali](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Kali)
  2. Windows
 
-## [Kali](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/docs/INSTALL.md)
+## <a name="Kali">Kali</a>
 
  * Installation movie.  
  [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Q8HtNxM9zOQ/0.jpg)](http://www.youtube.com/watch?v=Q8HtNxM9zOQ)
