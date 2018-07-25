@@ -1,6 +1,8 @@
 # Deep Exploit
 DeepExploit is **fully automated penetration test tool** linked with **[Metasploit](https://www.metasploit.com/)**.  
 
+![Overview](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/img/system_component.png)  
+
 DeepExploit identifies the status of all opened ports on the target server and **executes the exploit at pinpoint using Machine Learning**.  
 It's key features are following.  
 
