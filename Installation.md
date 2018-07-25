@@ -1,6 +1,6 @@
 # Installation
  1. [Kali](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Kali)
- 2. [Windows](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Installation#Win)
+ 2. Other OS (Coming soon)
 
 ## <a name="Kali">Kali</a>
 
@@ -24,9 +24,12 @@ root@kali:~/machine_learning_security/DeepExploit# pip3 install -r requirements.
 ```
 
 ### Step.3 Edit `config.ini` of DeepExploit.
-You have to be match `server_host` value with IP address of your environment.  
+You have to be match `server_host` value with IP address of your Kali Linux.  
 
  ```
+ root@kali:~/machine_learning_security/DeepExploit# vim config.ini
+ ...snip...
+
  [Common]
  server_host : 192.168.220.144
  server_port : 55553
@@ -35,25 +38,23 @@ You have to be match `server_host` value with IP address of your environment.
  ```
 
 ### Step.4 Edit `proxychains.conf`.
-You have to be match port number in `proxychains.conf` with the port number of `config.ini`.  
+You have to be match the `ProxyList` info in the `proxychains.conf` with the `proxy_host` and `proxy_port` in the `config.ini`.  
 
- * proxychains.conf
+ * proxychains.conf  
  ```
  root@kali:~/machine_learning_security/DeepExploit# vim /etc/proxychains.conf
  ...snip...
  
  [ProxyList]
- # add proxy here ...
- # meanwile
- # defaults set to "tor"
- # socks4  127.0.0.1 9050
+ ...snip...
  socks4  127.0.0.1 1080
  ```
 
- * config.ini
+ * config.ini  
  ```
  root@kali:~/machine_learning_security/DeepExploit# vim config.ini
  ...snip...
+
  proxy_host      : 127.0.0.1
  proxy_port      : 1080
  ```
@@ -126,7 +127,7 @@ msf> load msgrpc ServerHost=192.168.220.144 ServerPort=55553 User=test Pass=test
  |User|Any user name using authentication.|
  |Pass|Any password using authentication.|
 
-Then, you have to be match argument's values with the values of `config.ini`.  
+Then, you have to be match the argument's values with the values of the `config.ini`.  
 
  ```
  [Common]
@@ -136,7 +137,5 @@ Then, you have to be match argument's values with the values of `config.ini`.
  msgrpc_pass : test1234
  ```
 
----
-## <a name="Win">Windows</a>
-
-Coming soon.
+Installation is over.  
+Please, enjoy DeepExploit!!  
