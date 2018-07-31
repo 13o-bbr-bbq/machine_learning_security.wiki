@@ -13,7 +13,7 @@
  In this scenario, the DeepExploit execute the exploit to directly reachable server.  
 
  * Demo movie.  
- [![COMING SOON](http://img.youtube.com/vi/xxxxx/0.jpg)](http://www.youtube.com/watch?v=xxxxx)  
+ [![COMING SOON](http://img.youtube.com/vi/RsbTGnuwFok/0.jpg)](http://www.youtube.com/watch?v=RsbTGnuwFok)  
 
 ## <a name="Scenario_2">Scenario 2: Exploitation via compromised server.</a>
  ![Scenario_2](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/img/Demo2.png)  
@@ -22,7 +22,7 @@
  So, the DeepExploit must execute the exploit to the Server-B via the Server-A.  
 
  * Demo movie.  
- [![COMING SOON](http://img.youtube.com/vi/xxxxx/0.jpg)](http://www.youtube.com/watch?v=xxxxx)  
+ [![COMING SOON](http://img.youtube.com/vi/_Zt2UX-qqik/0.jpg)](http://www.youtube.com/watch?v=_Zt2UX-qqik)  
 
 ## <a name="Scenario_3">Scenario 3: Deep penetration.</a>
  ![Scenario_3](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/img/Demo3.png)  
