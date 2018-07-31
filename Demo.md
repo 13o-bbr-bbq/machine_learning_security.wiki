@@ -7,7 +7,7 @@
  Deep penetration.  
 
 ## <a name="Scenario_1">Scenario 1: Single target server.</a>
- ![Scenario_1](https://github.com/13o-bbr-bbq/machine_learning_security/tree/master/DeepExploit/img/Demo1.png)  
+ ![Scenario_1](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/img/Demo1.png)  
 
  This scenario is very simple.  
  In this scenario, the DeepExploit execute the exploit to directly reachable server.  
@@ -16,7 +16,7 @@
  [![COMING SOON](http://img.youtube.com/vi/xxxxx/0.jpg)](http://www.youtube.com/watch?v=xxxxx)  
 
 ## <a name="Scenario_2">Scenario 2: Exploitation via compromised server.</a>
- ![Scenario_2](https://github.com/13o-bbr-bbq/machine_learning_security/tree/master/DeepExploit/img/Demo2.png)  
+ ![Scenario_2](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/img/Demo2.png)  
 
  The DeepExploit can directly access to the Server-A, but cannot directly access to the Server-B.  
  So, the DeepExploit must execute the exploit to the Server-B via the Server-A.  
@@ -25,7 +25,7 @@
  [![COMING SOON](http://img.youtube.com/vi/xxxxx/0.jpg)](http://www.youtube.com/watch?v=xxxxx)  
 
 ## <a name="Scenario_3">Scenario 3: Deep penetration.</a>
- ![Scenario_3](https://github.com/13o-bbr-bbq/machine_learning_security/tree/master/DeepExploit/img/Demo3.png)  
+ ![Scenario_3](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/img/Demo3.png)  
 
  The DeepExploit can directly access to the Server-A, but cannot directly access to the Server-B and C.  
  So, the DeepExploit must execute the exploit to the Server-B and C via the Server-A.  
