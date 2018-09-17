@@ -29,7 +29,7 @@ root@kali:~/machine_learning_security/DeepExploit# python DeepExploit.py -t 192.
  |-m, --mode   |Execution mode "test".|
 
  * Demo) testing with 1 thread.  
- [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/TjyiN6cXd9E/0.jpg)](http://www.youtube.com/watch?v=TjyiN6cXd9E)
+ [Demonstration](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Demo)
 
 ### Step.2 Check scan report
 Please check scan report using any web browser.  
@@ -66,3 +66,16 @@ If you want to change option values, please input any value to `"user_specify"` 
         },
 ```
 Above example is to change value of `TARGETURI` option in exploit module "`exploit/unix/webapp/joomla_media_upload_exec`" to "`/my_original_dir/`" from "`/joomla`".  
+
+### 2. How to prohibit scanning of specific server.
+You can prohibit scanning of specific server using `config.ini`.  
+If you want to prohibit scanning specific server, please add IP address of target server to `prohibited_list` in [`config.ini`](https://raw.githubusercontent.com/13o-bbr-bbq/machine_learning_security/master/DeepExploit/config.ini) as following.  
+
+```
+[Metasploit]
+lport           : 4444
+proxy_host      : 127.0.0.1
+proxy_port      : 1080
+prohibited_list : 192.168.220.1@192.168.220.2@192.168.220.254
+path_collection : path@uri@dir@folder@file
+```
