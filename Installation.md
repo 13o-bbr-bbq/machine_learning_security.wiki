@@ -14,6 +14,7 @@ root@kali:~# git clone https://github.com/13o-bbr-bbq/machine_learning_security.
 
 ### Step.1 Get python3-pip
 ```
+root@kali:~# apt-get update
 root@kali:~# apt-get install python3-pip
 ```
 
