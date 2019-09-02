@@ -9,6 +9,7 @@
 # Presentation
 * [Black Hat USA 2018 Arsenal](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/doc/BHUSA2018Arsenal_20180802.pdf)
 * [DEF CON 26! AI Village Exhibit](https://github.com/13o-bbr-bbq/machine_learning_security/blob/master/DeepExploit/doc/DEFCON_AIVillage_20180802.pdf)
+* [Black Hat EURO 2018 Arsenal](https://www.slideshare.net/babaroa/deep-exploitblack-hat-europe-2018-arsenal)
 
 # Change log
 * [Change log](https://github.com/13o-bbr-bbq/machine_learning_security/wiki/Changelog)
